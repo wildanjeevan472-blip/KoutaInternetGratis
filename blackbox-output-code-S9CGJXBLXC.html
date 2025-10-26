@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacked!</title>
+    <style>
+        body {
+            background-color: black;
+            color: red;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        h1 {
+            font-size: 3em;
+            animation: blink 1s infinite;
+        }
+        p {
+            font-size: 1.5em;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .warning {
+            border: 2px solid red;
+            padding: 20px;
+            background-color: rgba(255, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="warning">
+            <h1>HP ANDA TELAH DIRETAS OLEH DANZYY!</h1>
+            <p>Semua data Anda sedang dicuri...</p>
+            <p>Kontak, foto, dan lokasi Anda telah dikompromikan!</p>
+        </div>
+    </div>
+    <script>
+        // Tambahkan efek suara jika diinginkan (opsional, pastikan file audio tersedia)
+        // const audio = new Audio('hack-sound.mp3');
+        // audio.play();
+
+        // Efek popup tambahan
+        setTimeout(() => {
+            alert("HACKED! Semua data Anda hilang!");
+        }, 3000);
+    </script>
+</body>
+</html>
